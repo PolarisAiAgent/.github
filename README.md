@@ -14,7 +14,7 @@ Polaris helps teams run reliable AI agents on infrastructure they control:
 - 🌐 Website: https://polarisai.dev  
 - 🧩 GitHub: https://github.com/polarisaiagent  
 - 💬 Contact: support@polarisai.dev  
-- 🔗 LinkedIn: https://linkedin.com/company/polarisai
+- 🔗 LinkedIn:https://www.linkedin.com/company/103280592
 
 ## Community
 We welcome issues, discussions, and PRs. If you’re evaluating Polaris for a production rollout, reach out and we’ll help you map a deployment plan.
